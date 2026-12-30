@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="sw"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yatima Umra - Zanzibar</title>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#065E60"><<link rel="apple-touch-icon" href="IMG-20261230-WA7284.jpg">
+<meta name="theme-color" content="#065E60"><link rel="apple-touch-icon" href="IMG-20261230-WA7284.jpg">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui}body{background:#F2F7F7;color:#222;padding:10px}
 .top{background:#065E60;color:#fff;padding:10px 14px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
