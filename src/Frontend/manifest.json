@@ -2,14 +2,14 @@
   "name": "Yatima Umra - Zanzibar",
   "short_name": "Yatima Umra",
   "description": "Msahada Yatima Amfikie Umra",
-  "start_url": "/index.html",
-  "scope": "/",
+  "start_url": "index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#F2F7F7",
   "theme_color": "#065E60",
   "orientation": "portrait",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "IMG-20261230-WA1894.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any maskable" },
+    { "src": "IMG-20261230-WA7284.jpg", "sizes": "192x192", "type": "image/jpeg", "purpose": "any maskable" }
   ]
 }
